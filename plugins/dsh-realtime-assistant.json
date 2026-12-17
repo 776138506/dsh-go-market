@@ -1,6 +1,6 @@
 {
   "name": "dsh-realtime-assistant",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "title": { "zh": "实时语音助手", "en": "Realtime Assistant" },
   "summary": {
     "zh": "在 DSH Go 与桌面原会话中使用 MOSS Live 或 OpenAI Realtime 全双工语音通话，支持音色试听，并写入原会话与轨迹。",
